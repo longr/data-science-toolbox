@@ -85,3 +85,11 @@ notebooks:
     path: prithvi-uk-crop-fine-tuning.ipynb
     assets:
       - crop-classification.png
+
+  - name: ds-toolbox-notebook-name
+    url: https://github.com/UKCEH-MolecularEcology/HARMONI.git
+    branch: modularise_toni_workflow
+    path: Scripts/soil-variable_analysis/soil-variable_analysis.ipynb
+    assets:
+      - images/
+
